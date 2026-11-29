@@ -1,3 +1,40 @@
+/* ShiftMoon campaign attribution patch. Campaign labels only; no personal identifiers.
+ * Load with defer after site.js. No cookies/storage/network collection.
+ * Only explicit allowlisted labels are sent to Apple, never arbitrary UTM text.
+ */
+(() => {
+  const allowed = new Set([
+    'ig-england-paid', 'ig-england-rota-v1', 'ig-england-pay-v1',
+    'ig-organic-rota', 'uk-shift-guides', 'uk-communities', 'uk-creator-pilot',
+    'shiftmoon_nl', 'shiftmoon_be', 'shiftmoon_fr', 'shiftmoon_es'
+  ]);
+  const here = new URL(location.href);
+  const explicit = here.searchParams.get('sm_campaign');
+  const source = here.searchParams.get('utm_source');
+  const medium = here.searchParams.get('utm_medium');
+  const utm = source === 'instagram' && medium === 'paid_social'
+    ? here.searchParams.get('utm_campaign') : null;
+  const campaign = allowed.has(explicit) ? explicit : allowed.has(utm) ? utm : null;
+  if (!campaign) return;
+  document.querySelectorAll('a[href]').forEach(link => {
+    let destination;
+    try { destination = new URL(link.getAttribute('href'), here); } catch { return; }
+    if (destination.protocol !== 'https:' && destination.protocol !== 'http:') return;
+    if (destination.hostname === 'apps.apple.com' &&
+        /\/id6818250917\/?$/.test(destination.pathname)) {
+      destination.searchParams.set('pt', '129540222');
+      destination.searchParams.set('ct', campaign);
+      destination.searchParams.set('mt', '8');
+      link.href = destination.href;
+    } else if (destination.origin === here.origin &&
+               destination.pathname !== here.pathname &&
+               !destination.pathname.startsWith('/assets/')) {
+      destination.searchParams.set('sm_campaign', campaign);
+      link.href = destination.href;
+    }
+  });
+})();
+
 const menu = document.querySelector('.menu-toggle');
 menu?.addEventListener('click', () => {
   const open = menu.getAttribute('aria-expanded') !== 'true';
