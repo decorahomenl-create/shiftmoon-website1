@@ -1,20 +1,23 @@
-/* ShiftMoon campaign attribution patch. Campaign labels only; no personal identifiers.
- * Load with defer after site.js. No cookies/storage/network collection.
- * Only explicit allowlisted labels are sent to Apple, never arbitrary UTM text.
- */
+// Only pass known campaign labels to the App Store.
 (() => {
   const allowed = new Set([
     'ig-england-paid', 'ig-england-rota-v1', 'ig-england-pay-v1',
     'ig-organic-rota', 'uk-shift-guides', 'uk-communities', 'uk-creator-pilot',
-    'shiftmoon_nl', 'shiftmoon_be', 'shiftmoon_fr', 'shiftmoon_es'
+    'shiftmoon_nl', 'shiftmoon_be', 'shiftmoon_fr', 'shiftmoon_es',
+    'factory_weekend_es_20261202', 'ig-organic-bio',
+    'ig-es-pay-dec26', 'ig-pl-rota-dec26', 'ig-he-night-dec26'
   ]);
   const here = new URL(location.href);
   const explicit = here.searchParams.get('sm_campaign');
   const source = here.searchParams.get('utm_source');
   const medium = here.searchParams.get('utm_medium');
-  const utm = source === 'instagram' && medium === 'paid_social'
+  const paid = source === 'instagram' && medium === 'paid_social'
     ? here.searchParams.get('utm_campaign') : null;
-  const campaign = allowed.has(explicit) ? explicit : allowed.has(utm) ? utm : null;
+  const bio = source === 'ig' && medium === 'social' &&
+    here.searchParams.get('utm_content') === 'link_in_bio';
+  let campaign = bio ? 'ig-organic-bio' : null;
+  if (allowed.has(paid)) campaign = paid;
+  if (allowed.has(explicit)) campaign = explicit;
   if (!campaign) return;
   document.querySelectorAll('a[href]').forEach(link => {
     let destination;
