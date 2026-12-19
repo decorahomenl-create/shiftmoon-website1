@@ -1,0 +1,18 @@
+.seo-tools {max-width: 720px; margin: auto; padding: 48px 20px 72px; line-height: 1.65; overflow-wrap: anywhere}
+.seo-tools h1 {font-size: clamp(2rem, 6vw, 3.4rem); line-height: 1.08; margin: 20px 0}
+.seo-tools h2 {margin-top: 32px; line-height: 1.25}
+.seo-tools p, .seo-tools li {margin-block: 0.6em}
+.seo-tools a:not(.button) {color: #5134b4; text-decoration: underline; text-underline-offset: .15em}
+.seo-tools form {background: #fff; color: #242135; padding: clamp(16px, 4vw, 30px); border: 1px solid #e5dff2; border-radius: 20px; margin-block: 26px}
+.seo-tools .pay-fields {display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px}
+.seo-tools label {display: grid; align-content: start; gap: .3em; font-weight: 650}
+.seo-tools input, .seo-tools select {max-width: 100%; min-width: 0; width: 100%; min-height: 46px; border: 1px solid #807593; border-radius: 9px; color: #242135; background: #fff; padding: 9px; font: inherit}
+.seo-tools button {border: none; min-height: 46px; cursor: pointer; margin-top: 20px}
+.seo-tools .button {background: #5b38cb; color: #fff}
+.seo-tools :focus-visible {outline: 3px solid #6541d2; outline-offset: 3px}
+.seo-tools dl {border-bottom: 1px solid #dcd4ed; padding: 16px 0; display: grid; grid-template-columns: minmax(0,1.5fr) minmax(0,1fr); gap: 8px; margin: 0}
+.seo-tools dd {text-align: right; margin: 0; font-variant-numeric: tabular-nums}
+.seo-tools #pay-error {color: #931b41; font-weight: bold}
+.seo-tools [hidden] {display: none}
+.seo-tools .seo-langs {display: flex; flex-wrap: wrap; gap: 14px}
+@media (max-width: 520px) {.seo-tools .pay-fields {grid-template-columns: 1fr}}

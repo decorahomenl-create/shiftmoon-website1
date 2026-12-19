@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shift pay calculator with shift premiums | ShiftMoon</title><meta name="description" content="Estimate gross pay for one shift from hourly pay, paid minutes and a night or evening premium. Free, with no signup or uploads."><meta name="theme-color" content="#f9f8f5">
+<link rel="canonical" href="https://shiftmoon.app/tools/shift-pay-calculator/"><link rel="alternate" hreflang="en" href="https://shiftmoon.app/tools/shift-pay-calculator/"><link rel="alternate" hreflang="nl" href="https://shiftmoon.app/nl/tools/ploegentoeslag-berekenen/"><link rel="alternate" hreflang="uk" href="https://shiftmoon.app/uk/tools/rozrakhunok-zarplaty-za-zminu/"><link rel="alternate" hreflang="x-default" href="https://shiftmoon.app/tools/shift-pay-calculator/">
+<link rel="icon" href="/assets/favicon.png"><link rel="stylesheet" href="/assets/site.css"><link rel="stylesheet" href="/assets/pay-tool.css">
+<meta property="og:type" content="website"><meta property="og:title" content="Shift pay calculator with shift premiums"><meta property="og:description" content="Estimate gross pay for one shift from hourly pay, paid minutes and a night or evening premium. Free, with no signup or uploads."><meta property="og:url" content="https://shiftmoon.app/tools/shift-pay-calculator/"><meta property="og:image" content="https://shiftmoon.app/assets/social-card.png"><script defer src="/assets/pay-tool.js"></script></head>
+<body><main id="main" class="seo-tools"><p><a href="/">ShiftMoon home</a></p><h1>Shift pay calculator with shift premiums</h1>
+<p>Estimate gross pay for one shift. Enter your paid minutes and the percentage that applies to the eligible part of the shift.</p>
+<form id="shift-pay-tool" novalidate>
+<div class="pay-fields">
+<label>Currency <select id="currency"><option value="EUR">EUR</option><option value="USD">USD</option><option value="GBP">GBP</option><option value="UAH">UAH</option><option value="PLN">PLN</option><option value="CAD">CAD</option><option value="AUD">AUD</option><option value="CHF">CHF</option></select></label>
+<label>Gross hourly pay <input id="rate" inputmode="decimal" maxlength="12" placeholder="20" required></label>
+<label>Paid minutes in the shift <input id="paid" inputmode="numeric" maxlength="4" placeholder="450" required></label>
+<label>Minutes eligible for the premium <input id="premiumMinutes" inputmode="numeric" maxlength="4" value="0" required></label>
+<label>Extra premium (%) <input id="percent" inputmode="decimal" maxlength="7" value="0" required></label>
+</div><button class="button" type="submit" disabled>Calculate gross pay</button>
+<p id="pay-error" tabindex="-1" hidden>Enter a positive hourly rate, 1–1,440 paid minutes, and eligible minutes from zero up to the paid minutes. Use a premium from 0 to 1,000%. Use a dot or comma for decimals, without thousands separators.</p>
+<div id="pay-results" tabindex="-1" hidden><dl><dt>Base pay</dt><dd id="pay-base"></dd><dt>Extra premium</dt><dd id="pay-premium"></dd><dt>Estimated gross pay</dt><dd id="pay-total"></dd></dl></div>
+<noscript><p>JavaScript is required for the interactive calculator. The worked example below can still be used.</p></noscript>
+</form>
+<p>Your entries stay in this browser. The calculator does not save or send them.</p><p><strong>Example: 7 h 30 min paid, 4 hours at +25% and a €20 hourly rate gives €150 base pay + €20 premium = €170 gross.</strong></p>
+<h2>How to count paid and premium time</h2><p>Subtract unpaid breaks before entering paid minutes. Count premium minutes only where the premium applies and you were paid. For example, 150% total pay means an extra 50%, not 150%.</p><p>This estimate covers one hourly shift and one percentage premium. It does not calculate tax, take-home pay, fixed allowances or overlapping premiums. Use the rate and rules from your own agreement and compare with your payslip.</p>
+<p><a href="/guides/shift-pay/">Read the guide to estimating shift pay</a></p><p><a class="button" href="https://apps.apple.com/app/id6818250917">Get ShiftMoon for iPhone</a></p>
+<nav class="seo-langs" aria-label="Languages"><a lang="nl" href="/nl/tools/ploegentoeslag-berekenen/">Nederlands</a> <a lang="uk" href="/uk/tools/rozrakhunok-zarplaty-za-zminu/">Українська</a></nav></main></body></html>

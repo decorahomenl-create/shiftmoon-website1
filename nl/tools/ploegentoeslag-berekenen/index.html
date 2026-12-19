@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ploegentoeslag berekenen: brutoloon per dienst | ShiftMoon</title><meta name="description" content="Bereken je geschatte brutoloon per dienst met uurloon, betaalde minuten en ploegentoeslag. Gratis, zonder account of loonstrook."><meta name="theme-color" content="#f9f8f5">
+<link rel="canonical" href="https://shiftmoon.app/nl/tools/ploegentoeslag-berekenen/"><link rel="alternate" hreflang="en" href="https://shiftmoon.app/tools/shift-pay-calculator/"><link rel="alternate" hreflang="nl" href="https://shiftmoon.app/nl/tools/ploegentoeslag-berekenen/"><link rel="alternate" hreflang="uk" href="https://shiftmoon.app/uk/tools/rozrakhunok-zarplaty-za-zminu/"><link rel="alternate" hreflang="x-default" href="https://shiftmoon.app/tools/shift-pay-calculator/">
+<link rel="icon" href="/assets/favicon.png"><link rel="stylesheet" href="/assets/site.css"><link rel="stylesheet" href="/assets/pay-tool.css">
+<meta property="og:type" content="website"><meta property="og:title" content="Ploegentoeslag berekenen: brutoloon per dienst"><meta property="og:description" content="Bereken je geschatte brutoloon per dienst met uurloon, betaalde minuten en ploegentoeslag. Gratis, zonder account of loonstrook."><meta property="og:url" content="https://shiftmoon.app/nl/tools/ploegentoeslag-berekenen/"><meta property="og:image" content="https://shiftmoon.app/assets/social-card.png"><script defer src="/assets/pay-tool.js"></script></head>
+<body><main id="main" class="seo-tools"><p><a href="/nl/">ShiftMoon startpagina</a></p><h1>Ploegentoeslag berekenen: brutoloon per dienst</h1>
+<p>Bereken een indicatie van je brutoloon voor één dienst. Vul je betaalde minuten in en het toeslagpercentage dat voor een deel van de dienst geldt.</p>
+<form id="shift-pay-tool" novalidate>
+<div class="pay-fields">
+<label>Valuta <select id="currency"><option value="EUR">EUR</option><option value="USD">USD</option><option value="GBP">GBP</option><option value="UAH">UAH</option><option value="PLN">PLN</option><option value="CAD">CAD</option><option value="AUD">AUD</option><option value="CHF">CHF</option></select></label>
+<label>Bruto uurloon <input id="rate" inputmode="decimal" maxlength="12" placeholder="20" required></label>
+<label>Betaalde minuten in de dienst <input id="paid" inputmode="numeric" maxlength="4" placeholder="450" required></label>
+<label>Minuten met toeslag <input id="premiumMinutes" inputmode="numeric" maxlength="4" value="0" required></label>
+<label>Extra toeslag (%) <input id="percent" inputmode="decimal" maxlength="7" value="0" required></label>
+</div><button class="button" type="submit" disabled>Bereken brutoloon</button>
+<p id="pay-error" tabindex="-1" hidden>Vul een positief uurloon en 1–1.440 betaalde minuten in. Het aantal minuten met toeslag mag niet hoger zijn dan de betaalde minuten. Kies een toeslag van 0 tot 1.000%. Gebruik een komma of punt voor decimalen, zonder duizendtallen.</p>
+<div id="pay-results" tabindex="-1" hidden><dl><dt>Basisloon</dt><dd id="pay-base"></dd><dt>Extra toeslag</dt><dd id="pay-premium"></dd><dt>Geschat brutoloon</dt><dd id="pay-total"></dd></dl></div>
+<noscript><p>Voor de interactieve rekenhulp is JavaScript nodig. Het rekenvoorbeeld hieronder blijft beschikbaar.</p></noscript>
+</form>
+<p>Je invoer blijft in je browser. De rekenhulp slaat niets op en verstuurt niets.</p><p><strong>Voorbeeld: 7 uur en 30 minuten betaald, waarvan 4 uur met 25% toeslag, bij € 20 per uur. Dat is € 150 basisloon + € 20 toeslag = € 170 bruto.</strong></p>
+<h2>Welke minuten tellen mee?</h2><p>Trek een onbetaalde pauze af van je betaalde tijd. Tel bij de minuten met toeslag alleen de betaalde tijd waarop de toeslag geldt. Staat er 150% totaal in je afspraken? Dan vul je 50% extra in, niet 150%.</p><p>Deze schatting geldt voor één dienst op basis van uurloon en één procentuele toeslag. Belastingen, nettoloon, vaste toeslagen en samenlopende toeslagen worden niet berekend. Gebruik je eigen loonafspraken en vergelijk de uitkomst met je loonstrook.</p>
+<p><a href="/nl/guides/shift-pay/">Lees de gids over loon bij ploegendiensten</a></p><p><a class="button" href="https://apps.apple.com/nl/app/id6818250917">Download ShiftMoon voor iPhone</a></p>
+<nav class="seo-langs" aria-label="Languages"><a lang="en" href="/tools/shift-pay-calculator/">English</a> <a lang="uk" href="/uk/tools/rozrakhunok-zarplaty-za-zminu/">Українська</a></nav></main></body></html>
