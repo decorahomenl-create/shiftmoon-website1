@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Калькулятор зарплати за зміну з надбавкою | ShiftMoon</title><meta name="description" content="Оціни зарплату брутто за зміну за погодинною ставкою, оплаченим часом і надбавкою. Безкоштовно, без реєстрації й завантаження платіжки."><meta name="theme-color" content="#f9f8f5">
+<link rel="canonical" href="https://shiftmoon.app/uk/tools/rozrakhunok-zarplaty-za-zminu/"><link rel="alternate" hreflang="en" href="https://shiftmoon.app/tools/shift-pay-calculator/"><link rel="alternate" hreflang="nl" href="https://shiftmoon.app/nl/tools/ploegentoeslag-berekenen/"><link rel="alternate" hreflang="uk" href="https://shiftmoon.app/uk/tools/rozrakhunok-zarplaty-za-zminu/"><link rel="alternate" hreflang="x-default" href="https://shiftmoon.app/tools/shift-pay-calculator/">
+<link rel="icon" href="/assets/favicon.png"><link rel="stylesheet" href="/assets/site.css"><link rel="stylesheet" href="/assets/pay-tool.css">
+<meta property="og:type" content="website"><meta property="og:title" content="Калькулятор зарплати за зміну з надбавкою"><meta property="og:description" content="Оціни зарплату брутто за зміну за погодинною ставкою, оплаченим часом і надбавкою. Безкоштовно, без реєстрації й завантаження платіжки."><meta property="og:url" content="https://shiftmoon.app/uk/tools/rozrakhunok-zarplaty-za-zminu/"><meta property="og:image" content="https://shiftmoon.app/assets/social-card.png"><script defer src="/assets/pay-tool.js"></script></head>
+<body><main id="main" class="seo-tools"><p><a href="/uk/">Головна ShiftMoon</a></p><h1>Калькулятор зарплати за зміну з надбавкою</h1>
+<p>Оціни зарплату брутто за одну зміну. Вкажи оплачені хвилини й відсоток надбавки за ту частину зміни, на яку вона діє.</p>
+<form id="shift-pay-tool" novalidate>
+<div class="pay-fields">
+<label>Валюта <select id="currency"><option value="EUR">EUR</option><option value="USD">USD</option><option value="GBP">GBP</option><option value="UAH">UAH</option><option value="PLN">PLN</option><option value="CAD">CAD</option><option value="AUD">AUD</option><option value="CHF">CHF</option></select></label>
+<label>Погодинна ставка брутто <input id="rate" inputmode="decimal" maxlength="12" placeholder="20" required></label>
+<label>Оплачені хвилини за зміну <input id="paid" inputmode="numeric" maxlength="4" placeholder="450" required></label>
+<label>Хвилини з надбавкою <input id="premiumMinutes" inputmode="numeric" maxlength="4" value="0" required></label>
+<label>Додаткова надбавка (%) <input id="percent" inputmode="decimal" maxlength="7" value="0" required></label>
+</div><button class="button" type="submit" disabled>Розрахувати брутто</button>
+<p id="pay-error" tabindex="-1" hidden>Вкажи додатну ставку, від 1 до 1440 оплачених хвилин і не більше цього числа хвилин з надбавкою. Надбавка має бути від 0 до 1000%. Десяткові дроби вводь із комою або крапкою, без розділювачів тисяч.</p>
+<div id="pay-results" tabindex="-1" hidden><dl><dt>Базова оплата</dt><dd id="pay-base"></dd><dt>Додаткова надбавка</dt><dd id="pay-premium"></dd><dt>Орієнтовно брутто</dt><dd id="pay-total"></dd></dl></div>
+<noscript><p>Для інтерактивного калькулятора потрібен JavaScript. Приклад розрахунку нижче залишається доступним.</p></noscript>
+</form>
+<p>Введені дані залишаються в браузері. Калькулятор їх не зберігає й не надсилає.</p><p><strong>Приклад: за 7 год 30 хв оплаченого часу, з яких 4 години з надбавкою 25%, при ставці €20/год вийде €150 базової оплати + €20 надбавки = €170 брутто.</strong></p>
+<h2>Які хвилини врахувати?</h2><p>Відніми неоплачену перерву від часу зміни. У хвилини з надбавкою включай лише оплачений час, на який вона діє. Якщо загальна ставка за ці години 150%, введи додаткові 50%, а не 150%.</p><p>Це оцінка для однієї погодинної зміни й однієї відсоткової надбавки. Калькулятор не враховує податки, нетто, фіксовані доплати та накладання надбавок. Бери ставку й правила зі свого договору, а результат звіряй з платіжкою.</p>
+<p><a href="/uk/guides/shift-pay/">Як оцінити зарплату за змінами</a></p><p><a class="button" href="https://apps.apple.com/app/id6818250917">Завантажити ShiftMoon для iPhone</a></p>
+<nav class="seo-langs" aria-label="Languages"><a lang="en" href="/tools/shift-pay-calculator/">English</a> <a lang="nl" href="/nl/tools/ploegentoeslag-berekenen/">Nederlands</a></nav></main></body></html>
