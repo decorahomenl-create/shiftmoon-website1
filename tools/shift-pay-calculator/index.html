@@ -1,24 +1,73 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Shift pay calculator with shift premiums | ShiftMoon</title><meta name="description" content="Estimate gross pay for one shift from hourly pay, paid minutes and a night or evening premium. Free, with no signup or uploads."><meta name="theme-color" content="#f9f8f5">
-<link rel="canonical" href="https://shiftmoon.app/tools/shift-pay-calculator/"><link rel="alternate" hreflang="en" href="https://shiftmoon.app/tools/shift-pay-calculator/"><link rel="alternate" hreflang="nl" href="https://shiftmoon.app/nl/tools/ploegentoeslag-berekenen/"><link rel="alternate" hreflang="uk" href="https://shiftmoon.app/uk/tools/rozrakhunok-zarplaty-za-zminu/"><link rel="alternate" hreflang="x-default" href="https://shiftmoon.app/tools/shift-pay-calculator/">
-<link rel="icon" href="/assets/favicon.png"><link rel="stylesheet" href="/assets/site.css"><link rel="stylesheet" href="/assets/pay-tool.css">
-<meta property="og:type" content="website"><meta property="og:title" content="Shift pay calculator with shift premiums"><meta property="og:description" content="Estimate gross pay for one shift from hourly pay, paid minutes and a night or evening premium. Free, with no signup or uploads."><meta property="og:url" content="https://shiftmoon.app/tools/shift-pay-calculator/"><meta property="og:image" content="https://shiftmoon.app/assets/social-card.png"><script defer src="/assets/pay-tool.js"></script></head>
-<body><main id="main" class="seo-tools"><p><a href="/">ShiftMoon home</a></p><h1>Shift pay calculator with shift premiums</h1>
-<p>Estimate gross pay for one shift. Enter your paid minutes and the percentage that applies to the eligible part of the shift.</p>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shift pay calculator | ShiftMoon</title><meta name="description" content="Estimate gross pay for one shift, including one night, weekend or other percentage premium."><meta name="theme-color" content="#f9f8f5">
+<link rel="canonical" href="https://shiftmoon.app/tools/shift-pay-calculator/">
+<link rel="alternate" hreflang="en" href="https://shiftmoon.app/tools/shift-pay-calculator/">
+<link rel="alternate" hreflang="nl" href="https://shiftmoon.app/nl/tools/ploegentoeslag-berekenen/">
+<link rel="alternate" hreflang="de" href="https://shiftmoon.app/de/tools/shift-pay-calculator/">
+<link rel="alternate" hreflang="fr" href="https://shiftmoon.app/fr/tools/shift-pay-calculator/">
+<link rel="alternate" hreflang="es" href="https://shiftmoon.app/es/tools/shift-pay-calculator/">
+<link rel="alternate" hreflang="it" href="https://shiftmoon.app/it/tools/shift-pay-calculator/">
+<link rel="alternate" hreflang="pt-PT" href="https://shiftmoon.app/pt-pt/tools/shift-pay-calculator/">
+<link rel="alternate" hreflang="pt-BR" href="https://shiftmoon.app/pt-br/tools/shift-pay-calculator/">
+<link rel="alternate" hreflang="pl" href="https://shiftmoon.app/pl/tools/shift-pay-calculator/">
+<link rel="alternate" hreflang="uk" href="https://shiftmoon.app/uk/tools/rozrakhunok-zarplaty-za-zminu/">
+<link rel="alternate" hreflang="ru" href="https://shiftmoon.app/ru/tools/shift-pay-calculator/">
+<link rel="alternate" hreflang="tr" href="https://shiftmoon.app/tr/tools/shift-pay-calculator/">
+<link rel="alternate" hreflang="ar" href="https://shiftmoon.app/ar/tools/shift-pay-calculator/">
+<link rel="alternate" hreflang="he" href="https://shiftmoon.app/he/tools/shift-pay-calculator/">
+<link rel="alternate" hreflang="sv" href="https://shiftmoon.app/sv/tools/shift-pay-calculator/">
+<link rel="alternate" hreflang="da" href="https://shiftmoon.app/da/tools/shift-pay-calculator/">
+<link rel="alternate" hreflang="nb" href="https://shiftmoon.app/nb/tools/shift-pay-calculator/">
+<link rel="alternate" hreflang="fi" href="https://shiftmoon.app/fi/tools/shift-pay-calculator/">
+<link rel="alternate" hreflang="ja" href="https://shiftmoon.app/ja/tools/shift-pay-calculator/">
+<link rel="alternate" hreflang="ko" href="https://shiftmoon.app/ko/tools/shift-pay-calculator/">
+<link rel="alternate" hreflang="x-default" href="https://shiftmoon.app/tools/shift-pay-calculator/">
+<link rel="icon" href="/assets/favicon.png"><link rel="stylesheet" href="/assets/site.css"><link rel="stylesheet" href="/assets/pay-calculator.css">
+<meta property="og:type" content="website"><meta property="og:title" content="Shift pay calculator"><meta property="og:description" content="Estimate gross pay for one shift, including one night, weekend or other percentage premium."><meta property="og:url" content="https://shiftmoon.app/tools/shift-pay-calculator/"><meta property="og:image" content="https://shiftmoon.app/assets/social-card.png">
+<script defer src="/assets/pay-tool.js"></script>
+</head>
+<body class="pay-page"><main id="main" class="pay-shell">
+<a class="pay-back" href="/"><img src="/assets/app-icon-small.webp" alt="" width="31" height="31">ShiftMoon home</a>
+<header class="pay-intro"><span class="eyebrow">Free calculator · No account required</span><h1>Shift pay calculator</h1><p>Estimate gross pay for one shift, including one night, weekend or other percentage premium.</p></header>
+<div class="pay-columns">
+<section class="pay-card" aria-labelledby="shift-details-title">
+<h2 id="shift-details-title">Your shift details</h2>
 <form id="shift-pay-tool" novalidate>
-<div class="pay-fields">
-<label>Currency <select id="currency"><option value="EUR">EUR</option><option value="USD">USD</option><option value="GBP">GBP</option><option value="UAH">UAH</option><option value="PLN">PLN</option><option value="CAD">CAD</option><option value="AUD">AUD</option><option value="CHF">CHF</option></select></label>
-<label>Gross hourly pay <input id="rate" inputmode="decimal" maxlength="12" placeholder="20" required></label>
-<label>Paid minutes in the shift <input id="paid" inputmode="numeric" maxlength="4" placeholder="450" required></label>
-<label>Minutes eligible for the premium <input id="premiumMinutes" inputmode="numeric" maxlength="4" value="0" required></label>
-<label>Extra premium (%) <input id="percent" inputmode="decimal" maxlength="7" value="0" required></label>
-</div><button class="button" type="submit" disabled>Calculate gross pay</button>
-<p id="pay-error" tabindex="-1" hidden>Enter a positive hourly rate, 1–1,440 paid minutes, and eligible minutes from zero up to the paid minutes. Use a premium from 0 to 1,000%. Use a dot or comma for decimals, without thousands separators.</p>
-<div id="pay-results" tabindex="-1" hidden><dl><dt>Base pay</dt><dd id="pay-base"></dd><dt>Extra premium</dt><dd id="pay-premium"></dd><dt>Estimated gross pay</dt><dd id="pay-total"></dd></dl></div>
-<noscript><p>JavaScript is required for the interactive calculator. The worked example below can still be used.</p></noscript>
+<div id="pay-error" tabindex="-1" hidden class="pay-error"><p>Check the highlighted field. Use different start and end times, a break shorter than the shift, and premium minutes no higher than paid time. Use a dot or comma for decimals, without thousands separators.</p><a href="#rate">Go to the field</a></div>
+<div class="pay-field-grid">
+<div class="pay-field"><label for="rate">Gross hourly rate</label><input id="rate" inputmode="decimal" maxlength="12" required></div>
+<div class="pay-field"><label for="currency">Currency</label><select id="currency" dir="ltr"><option value="EUR">EUR</option><option value="USD">USD</option><option value="GBP">GBP</option><option value="CAD">CAD</option><option value="AUD">AUD</option><option value="NZD">NZD</option><option value="CHF">CHF</option><option value="PLN">PLN</option><option value="CZK">CZK</option><option value="UAH">UAH</option><option value="RUB">RUB</option><option value="TRY">TRY</option><option value="BRL">BRL</option><option value="MXN">MXN</option><option value="SEK">SEK</option><option value="DKK">DKK</option><option value="NOK">NOK</option><option value="ILS">ILS</option><option value="SAR">SAR</option><option value="AED">AED</option><option value="JPY">JPY</option><option value="KRW">KRW</option><option value="INR">INR</option><option value="ZAR">ZAR</option></select></div>
+<div class="pay-field"><label for="start">Shift starts</label><input id="start" type="time" required></div>
+<div class="pay-field"><label for="end">Shift ends</label><input id="end" type="time" required aria-describedby="overnight"><p class="pay-next" id="overnight" hidden>Ends the next day</p></div>
+<div class="pay-field"><label for="break">Unpaid break (minutes)</label><input id="break" inputmode="numeric" maxlength="4" value="0"></div>
+</div>
+<fieldset class="pay-premium-fields" aria-label="Extra premium (%)">
+<div class="pay-field-grid">
+<div class="pay-field"><label for="percent">Extra premium (%)</label><input id="percent" inputmode="decimal" maxlength="7" value="0" aria-describedby="premium-hint"></div>
+<div class="pay-field"><label for="premiumMinutes">Paid minutes at the premium rate</label><input id="premiumMinutes" inputmode="numeric" maxlength="4" aria-describedby="premium-hint"></div>
+</div><p id="premium-hint" class="pay-hint">Leave blank if the premium applies to all paid time. For 150% total pay, enter 50%.</p>
+</fieldset>
+<div class="pay-actions"><button class="button violet" type="submit" disabled>Calculate gross pay</button><button class="button secondary" type="button" id="pay-example" disabled>Load an example</button></div>
+<noscript><p>Enable JavaScript to calculate. You can still read the example below.</p></noscript>
 </form>
-<p>Your entries stay in this browser. The calculator does not save or send them.</p><p><strong>Example: 7 h 30 min paid, 4 hours at +25% and a €20 hourly rate gives €150 base pay + €20 premium = €170 gross.</strong></p>
-<h2>How to count paid and premium time</h2><p>Subtract unpaid breaks before entering paid minutes. Count premium minutes only where the premium applies and you were paid. For example, 150% total pay means an extra 50%, not 150%.</p><p>This estimate covers one hourly shift and one percentage premium. It does not calculate tax, take-home pay, fixed allowances or overlapping premiums. Use the rate and rules from your own agreement and compare with your payslip.</p>
-<p><a href="/guides/shift-pay/">Read the guide to estimating shift pay</a></p><p><a class="button" href="https://apps.apple.com/app/id6818250917">Get ShiftMoon for iPhone</a></p>
-<nav class="seo-langs" aria-label="Languages"><a lang="nl" href="/nl/tools/ploegentoeslag-berekenen/">Nederlands</a> <a lang="uk" href="/uk/tools/rozrakhunok-zarplaty-za-zminu/">Українська</a></nav></main></body></html>
+<p class="pay-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="3"/><path d="M8 10V7a4 4 0 1 1 8 0v3"/></svg><span>Your entries stay in this browser. No sign-in, storage or upload.</span></p>
+</section>
+<section class="pay-card pay-result" aria-labelledby="pay-result-title"><h2 id="pay-result-title">Estimated gross pay</h2>
+<p id="pay-empty">Enter your shift details, then calculate to see the breakdown.</p>
+<div id="pay-results" tabindex="-1" hidden>
+<p class="pay-total"><bdi id="pay-total"></bdi></p>
+<dl>
+<div><dt>Paid time</dt><dd><bdi id="pay-paid"></bdi></dd></div>
+<div id="pay-eligible-row" hidden><dt>Paid time with premium</dt><dd><bdi id="pay-eligible"></bdi></dd></div>
+<div><dt>Base pay</dt><dd><bdi id="pay-base"></bdi></dd></div>
+<div><dt>Extra premium</dt><dd><bdi id="pay-premium"></bdi></dd></div>
+</dl></div></section>
+</div>
+<section class="pay-card pay-guide" aria-labelledby="pay-example-title">
+<h2 id="pay-example-title">Load an example</h2><p>Example: 22:00 to 06:00, a 30-minute unpaid break, €20 per hour, and 4 paid hours with a 25% premium gives €170 gross.</p><p>This is an estimate, before tax and deductions. It does not cover fixed allowances or overlapping premiums. Check the rules in your contract or payslip.</p>
+<a class="button secondary" href="https://apps.apple.com/app/id6818250917">Get ShiftMoon for iPhone</a>
+<details class="pay-lang"><summary>Calculator language</summary><nav aria-label="Calculator language"><a lang="en" hreflang="en" href="/tools/shift-pay-calculator/" aria-current="page">English</a><a lang="nl" hreflang="nl" href="/nl/tools/ploegentoeslag-berekenen/">Nederlands</a><a lang="de" hreflang="de" href="/de/tools/shift-pay-calculator/">Deutsch</a><a lang="fr" hreflang="fr" href="/fr/tools/shift-pay-calculator/">Français</a><a lang="es" hreflang="es" href="/es/tools/shift-pay-calculator/">Español</a><a lang="it" hreflang="it" href="/it/tools/shift-pay-calculator/">Italiano</a><a lang="pt-PT" hreflang="pt-PT" href="/pt-pt/tools/shift-pay-calculator/">Português (Portugal)</a><a lang="pt-BR" hreflang="pt-BR" href="/pt-br/tools/shift-pay-calculator/">Português (Brasil)</a><a lang="pl" hreflang="pl" href="/pl/tools/shift-pay-calculator/">Polski</a><a lang="uk" hreflang="uk" href="/uk/tools/rozrakhunok-zarplaty-za-zminu/">Українська</a><a lang="ru" hreflang="ru" href="/ru/tools/shift-pay-calculator/">Русский</a><a lang="tr" hreflang="tr" href="/tr/tools/shift-pay-calculator/">Türkçe</a><a lang="ar" hreflang="ar" href="/ar/tools/shift-pay-calculator/">العربية</a><a lang="he" hreflang="he" href="/he/tools/shift-pay-calculator/">עברית</a><a lang="sv" hreflang="sv" href="/sv/tools/shift-pay-calculator/">Svenska</a><a lang="da" hreflang="da" href="/da/tools/shift-pay-calculator/">Dansk</a><a lang="nb" hreflang="nb" href="/nb/tools/shift-pay-calculator/">Norsk bokmål</a><a lang="fi" hreflang="fi" href="/fi/tools/shift-pay-calculator/">Suomi</a><a lang="ja" hreflang="ja" href="/ja/tools/shift-pay-calculator/">日本語</a><a lang="ko" hreflang="ko" href="/ko/tools/shift-pay-calculator/">한국어</a></nav></details></section>
+</main></body></html>
