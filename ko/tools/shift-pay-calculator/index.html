@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>교대 근무 세전 급여 계산기 | ShiftMoon</title><meta name="description" content="야간·주말 등 한 가지 할증률을 적용해 한 번의 교대 근무에 대한 세전 급여를 추정하세요."><meta name="theme-color" content="#f9f8f5">
+<link rel="canonical" href="https://shiftmoon.app/ko/tools/shift-pay-calculator/">
+<link rel="alternate" hreflang="en" href="https://shiftmoon.app/tools/shift-pay-calculator/">
+<link rel="alternate" hreflang="nl" href="https://shiftmoon.app/nl/tools/ploegentoeslag-berekenen/">
+<link rel="alternate" hreflang="de" href="https://shiftmoon.app/de/tools/shift-pay-calculator/">
+<link rel="alternate" hreflang="fr" href="https://shiftmoon.app/fr/tools/shift-pay-calculator/">
+<link rel="alternate" hreflang="es" href="https://shiftmoon.app/es/tools/shift-pay-calculator/">
+<link rel="alternate" hreflang="it" href="https://shiftmoon.app/it/tools/shift-pay-calculator/">
+<link rel="alternate" hreflang="pt-PT" href="https://shiftmoon.app/pt-pt/tools/shift-pay-calculator/">
+<link rel="alternate" hreflang="pt-BR" href="https://shiftmoon.app/pt-br/tools/shift-pay-calculator/">
+<link rel="alternate" hreflang="pl" href="https://shiftmoon.app/pl/tools/shift-pay-calculator/">
+<link rel="alternate" hreflang="uk" href="https://shiftmoon.app/uk/tools/rozrakhunok-zarplaty-za-zminu/">
+<link rel="alternate" hreflang="ru" href="https://shiftmoon.app/ru/tools/shift-pay-calculator/">
+<link rel="alternate" hreflang="tr" href="https://shiftmoon.app/tr/tools/shift-pay-calculator/">
+<link rel="alternate" hreflang="ar" href="https://shiftmoon.app/ar/tools/shift-pay-calculator/">
+<link rel="alternate" hreflang="he" href="https://shiftmoon.app/he/tools/shift-pay-calculator/">
+<link rel="alternate" hreflang="sv" href="https://shiftmoon.app/sv/tools/shift-pay-calculator/">
+<link rel="alternate" hreflang="da" href="https://shiftmoon.app/da/tools/shift-pay-calculator/">
+<link rel="alternate" hreflang="nb" href="https://shiftmoon.app/nb/tools/shift-pay-calculator/">
+<link rel="alternate" hreflang="fi" href="https://shiftmoon.app/fi/tools/shift-pay-calculator/">
+<link rel="alternate" hreflang="ja" href="https://shiftmoon.app/ja/tools/shift-pay-calculator/">
+<link rel="alternate" hreflang="ko" href="https://shiftmoon.app/ko/tools/shift-pay-calculator/">
+<link rel="alternate" hreflang="x-default" href="https://shiftmoon.app/tools/shift-pay-calculator/">
+<link rel="icon" href="/assets/favicon.png"><link rel="stylesheet" href="/assets/site.css"><link rel="stylesheet" href="/assets/pay-calculator.css">
+<meta property="og:type" content="website"><meta property="og:title" content="교대 근무 세전 급여 계산기"><meta property="og:description" content="야간·주말 등 한 가지 할증률을 적용해 한 번의 교대 근무에 대한 세전 급여를 추정하세요."><meta property="og:url" content="https://shiftmoon.app/ko/tools/shift-pay-calculator/"><meta property="og:image" content="https://shiftmoon.app/assets/social-card.png">
+<script defer src="/assets/pay-tool.js"></script>
+</head>
+<body class="pay-page"><main id="main" class="pay-shell">
+<a class="pay-back" href="/ko/"><img src="/assets/app-icon-small.webp" alt="" width="31" height="31">ShiftMoon 홈</a>
+<header class="pay-intro"><span class="eyebrow">무료 계산기 · 계정 불필요</span><h1>교대 근무 세전 급여 계산기</h1><p>야간·주말 등 한 가지 할증률을 적용해 한 번의 교대 근무에 대한 세전 급여를 추정하세요.</p></header>
+<div class="pay-columns">
+<section class="pay-card" aria-labelledby="shift-details-title">
+<h2 id="shift-details-title">교대 근무 정보</h2>
+<form id="shift-pay-tool" novalidate>
+<div id="pay-error" tabindex="-1" hidden class="pay-error"><p>표시된 항목을 확인하세요. 시작과 종료 시각을 다르게 정하고, 휴게 시간은 근무보다 짧게, 수당 적용 시간은 유급 시간 이내로 입력하세요. 소수점은 점이나 쉼표를 쓰고 천 단위 구분은 넣지 마세요.</p><a href="#rate">입력 칸으로 이동</a></div>
+<div class="pay-field-grid">
+<div class="pay-field"><label for="rate">세전 시급</label><input id="rate" inputmode="decimal" maxlength="12" required></div>
+<div class="pay-field"><label for="currency">통화</label><select id="currency" dir="ltr"><option value="KRW">KRW</option><option value="EUR">EUR</option><option value="USD">USD</option><option value="GBP">GBP</option><option value="CAD">CAD</option><option value="AUD">AUD</option><option value="NZD">NZD</option><option value="CHF">CHF</option><option value="PLN">PLN</option><option value="CZK">CZK</option><option value="UAH">UAH</option><option value="RUB">RUB</option><option value="TRY">TRY</option><option value="BRL">BRL</option><option value="MXN">MXN</option><option value="SEK">SEK</option><option value="DKK">DKK</option><option value="NOK">NOK</option><option value="ILS">ILS</option><option value="SAR">SAR</option><option value="AED">AED</option><option value="JPY">JPY</option><option value="INR">INR</option><option value="ZAR">ZAR</option></select></div>
+<div class="pay-field"><label for="start">근무 시작</label><input id="start" type="time" required></div>
+<div class="pay-field"><label for="end">근무 종료</label><input id="end" type="time" required aria-describedby="overnight"><p class="pay-next" id="overnight" hidden>다음 날 종료</p></div>
+<div class="pay-field"><label for="break">무급 휴게 시간(분)</label><input id="break" inputmode="numeric" maxlength="4" value="0"></div>
+</div>
+<fieldset class="pay-premium-fields" aria-label="추가 수당률(%)">
+<div class="pay-field-grid">
+<div class="pay-field"><label for="percent">추가 수당률(%)</label><input id="percent" inputmode="decimal" maxlength="7" value="0" aria-describedby="premium-hint"></div>
+<div class="pay-field"><label for="premiumMinutes">수당이 적용되는 유급 시간(분)</label><input id="premiumMinutes" inputmode="numeric" maxlength="4" aria-describedby="premium-hint"></div>
+</div><p id="premium-hint" class="pay-hint">모든 유급 시간에 수당이 적용되면 비워 두세요. 총 지급률이 150%라면 50%를 입력하세요.</p>
+</fieldset>
+<div class="pay-actions"><button class="button violet" type="submit" disabled>세전 급여 계산</button><button class="button secondary" type="button" id="pay-example" disabled>예시 불러오기</button></div>
+<noscript><p>계산하려면 JavaScript를 켜세요. 아래 예시는 그대로 볼 수 있습니다.</p></noscript>
+</form>
+<p class="pay-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="3"/><path d="M8 10V7a4 4 0 1 1 8 0v3"/></svg><span>입력한 내용은 브라우저에만 남습니다. 로그인, 저장, 전송이 필요 없습니다.</span></p>
+</section>
+<section class="pay-card pay-result" aria-labelledby="pay-result-title"><h2 id="pay-result-title">예상 세전 급여</h2>
+<p id="pay-empty">근무 정보를 입력하고 계산하면 급여 내역이 표시됩니다.</p>
+<div id="pay-results" tabindex="-1" hidden>
+<p class="pay-total"><bdi id="pay-total"></bdi></p>
+<dl>
+<div><dt>유급 시간</dt><dd><bdi id="pay-paid"></bdi></dd></div>
+<div id="pay-eligible-row" hidden><dt>수당이 적용된 유급 시간</dt><dd><bdi id="pay-eligible"></bdi></dd></div>
+<div><dt>기본 급여</dt><dd><bdi id="pay-base"></bdi></dd></div>
+<div><dt>추가 수당</dt><dd><bdi id="pay-premium"></bdi></dd></div>
+</dl></div></section>
+</div>
+<section class="pay-card pay-guide" aria-labelledby="pay-example-title">
+<h2 id="pay-example-title">예시 불러오기</h2><p>예시: 22:00부터 다음 날 06:00까지 일하고 무급 휴게 30분을 빼면, 시급 €20에 유급 4시간에 25% 할증을 적용해 세전 €170입니다.</p><p>세금과 공제 전의 추정치입니다. 고정 수당이나 수당 중복은 계산하지 않습니다. 계약서나 급여 명세서에서 조건을 확인하세요.</p>
+<a class="button secondary" href="https://apps.apple.com/app/id6818250917">iPhone용 ShiftMoon 다운로드</a>
+<details class="pay-lang"><summary>계산기 언어</summary><nav aria-label="계산기 언어"><a lang="en" hreflang="en" href="/tools/shift-pay-calculator/">English</a><a lang="nl" hreflang="nl" href="/nl/tools/ploegentoeslag-berekenen/">Nederlands</a><a lang="de" hreflang="de" href="/de/tools/shift-pay-calculator/">Deutsch</a><a lang="fr" hreflang="fr" href="/fr/tools/shift-pay-calculator/">Français</a><a lang="es" hreflang="es" href="/es/tools/shift-pay-calculator/">Español</a><a lang="it" hreflang="it" href="/it/tools/shift-pay-calculator/">Italiano</a><a lang="pt-PT" hreflang="pt-PT" href="/pt-pt/tools/shift-pay-calculator/">Português (Portugal)</a><a lang="pt-BR" hreflang="pt-BR" href="/pt-br/tools/shift-pay-calculator/">Português (Brasil)</a><a lang="pl" hreflang="pl" href="/pl/tools/shift-pay-calculator/">Polski</a><a lang="uk" hreflang="uk" href="/uk/tools/rozrakhunok-zarplaty-za-zminu/">Українська</a><a lang="ru" hreflang="ru" href="/ru/tools/shift-pay-calculator/">Русский</a><a lang="tr" hreflang="tr" href="/tr/tools/shift-pay-calculator/">Türkçe</a><a lang="ar" hreflang="ar" href="/ar/tools/shift-pay-calculator/">العربية</a><a lang="he" hreflang="he" href="/he/tools/shift-pay-calculator/">עברית</a><a lang="sv" hreflang="sv" href="/sv/tools/shift-pay-calculator/">Svenska</a><a lang="da" hreflang="da" href="/da/tools/shift-pay-calculator/">Dansk</a><a lang="nb" hreflang="nb" href="/nb/tools/shift-pay-calculator/">Norsk bokmål</a><a lang="fi" hreflang="fi" href="/fi/tools/shift-pay-calculator/">Suomi</a><a lang="ja" hreflang="ja" href="/ja/tools/shift-pay-calculator/">日本語</a><a lang="ko" hreflang="ko" href="/ko/tools/shift-pay-calculator/" aria-current="page">한국어</a></nav></details></section>
+</main></body></html>

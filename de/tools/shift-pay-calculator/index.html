@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Schichtlohn-Rechner mit Zuschlag | ShiftMoon</title><meta name="description" content="Berechne den geschätzten Bruttolohn einer Schicht mit einem prozentualen Nacht-, Wochenend- oder anderen Zuschlag."><meta name="theme-color" content="#f9f8f5">
+<link rel="canonical" href="https://shiftmoon.app/de/tools/shift-pay-calculator/">
+<link rel="alternate" hreflang="en" href="https://shiftmoon.app/tools/shift-pay-calculator/">
+<link rel="alternate" hreflang="nl" href="https://shiftmoon.app/nl/tools/ploegentoeslag-berekenen/">
+<link rel="alternate" hreflang="de" href="https://shiftmoon.app/de/tools/shift-pay-calculator/">
+<link rel="alternate" hreflang="fr" href="https://shiftmoon.app/fr/tools/shift-pay-calculator/">
+<link rel="alternate" hreflang="es" href="https://shiftmoon.app/es/tools/shift-pay-calculator/">
+<link rel="alternate" hreflang="it" href="https://shiftmoon.app/it/tools/shift-pay-calculator/">
+<link rel="alternate" hreflang="pt-PT" href="https://shiftmoon.app/pt-pt/tools/shift-pay-calculator/">
+<link rel="alternate" hreflang="pt-BR" href="https://shiftmoon.app/pt-br/tools/shift-pay-calculator/">
+<link rel="alternate" hreflang="pl" href="https://shiftmoon.app/pl/tools/shift-pay-calculator/">
+<link rel="alternate" hreflang="uk" href="https://shiftmoon.app/uk/tools/rozrakhunok-zarplaty-za-zminu/">
+<link rel="alternate" hreflang="ru" href="https://shiftmoon.app/ru/tools/shift-pay-calculator/">
+<link rel="alternate" hreflang="tr" href="https://shiftmoon.app/tr/tools/shift-pay-calculator/">
+<link rel="alternate" hreflang="ar" href="https://shiftmoon.app/ar/tools/shift-pay-calculator/">
+<link rel="alternate" hreflang="he" href="https://shiftmoon.app/he/tools/shift-pay-calculator/">
+<link rel="alternate" hreflang="sv" href="https://shiftmoon.app/sv/tools/shift-pay-calculator/">
+<link rel="alternate" hreflang="da" href="https://shiftmoon.app/da/tools/shift-pay-calculator/">
+<link rel="alternate" hreflang="nb" href="https://shiftmoon.app/nb/tools/shift-pay-calculator/">
+<link rel="alternate" hreflang="fi" href="https://shiftmoon.app/fi/tools/shift-pay-calculator/">
+<link rel="alternate" hreflang="ja" href="https://shiftmoon.app/ja/tools/shift-pay-calculator/">
+<link rel="alternate" hreflang="ko" href="https://shiftmoon.app/ko/tools/shift-pay-calculator/">
+<link rel="alternate" hreflang="x-default" href="https://shiftmoon.app/tools/shift-pay-calculator/">
+<link rel="icon" href="/assets/favicon.png"><link rel="stylesheet" href="/assets/site.css"><link rel="stylesheet" href="/assets/pay-calculator.css">
+<meta property="og:type" content="website"><meta property="og:title" content="Schichtlohn-Rechner mit Zuschlag"><meta property="og:description" content="Berechne den geschätzten Bruttolohn einer Schicht mit einem prozentualen Nacht-, Wochenend- oder anderen Zuschlag."><meta property="og:url" content="https://shiftmoon.app/de/tools/shift-pay-calculator/"><meta property="og:image" content="https://shiftmoon.app/assets/social-card.png">
+<script defer src="/assets/pay-tool.js"></script>
+</head>
+<body class="pay-page"><main id="main" class="pay-shell">
+<a class="pay-back" href="/de/"><img src="/assets/app-icon-small.webp" alt="" width="31" height="31">ShiftMoon-Startseite</a>
+<header class="pay-intro"><span class="eyebrow">Kostenloser Rechner · Kein Konto nötig</span><h1>Schichtlohn-Rechner mit Zuschlag</h1><p>Berechne den geschätzten Bruttolohn einer Schicht mit einem prozentualen Nacht-, Wochenend- oder anderen Zuschlag.</p></header>
+<div class="pay-columns">
+<section class="pay-card" aria-labelledby="shift-details-title">
+<h2 id="shift-details-title">Deine Schichtdaten</h2>
+<form id="shift-pay-tool" novalidate>
+<div id="pay-error" tabindex="-1" hidden class="pay-error"><p>Prüfe das markierte Feld. Beginn und Ende müssen verschieden sein, die Pause kürzer als die Schicht und die Zuschlagsminuten höchstens so lang wie die bezahlte Zeit. Komma oder Punkt für Dezimalzahlen, ohne Tausendertrennzeichen.</p><a href="#rate">Zum Feld</a></div>
+<div class="pay-field-grid">
+<div class="pay-field"><label for="rate">Bruttostundenlohn</label><input id="rate" inputmode="decimal" maxlength="12" required></div>
+<div class="pay-field"><label for="currency">Währung</label><select id="currency" dir="ltr"><option value="EUR">EUR</option><option value="USD">USD</option><option value="GBP">GBP</option><option value="CAD">CAD</option><option value="AUD">AUD</option><option value="NZD">NZD</option><option value="CHF">CHF</option><option value="PLN">PLN</option><option value="CZK">CZK</option><option value="UAH">UAH</option><option value="RUB">RUB</option><option value="TRY">TRY</option><option value="BRL">BRL</option><option value="MXN">MXN</option><option value="SEK">SEK</option><option value="DKK">DKK</option><option value="NOK">NOK</option><option value="ILS">ILS</option><option value="SAR">SAR</option><option value="AED">AED</option><option value="JPY">JPY</option><option value="KRW">KRW</option><option value="INR">INR</option><option value="ZAR">ZAR</option></select></div>
+<div class="pay-field"><label for="start">Schichtbeginn</label><input id="start" type="time" required></div>
+<div class="pay-field"><label for="end">Schichtende</label><input id="end" type="time" required aria-describedby="overnight"><p class="pay-next" id="overnight" hidden>Endet am nächsten Tag</p></div>
+<div class="pay-field"><label for="break">Unbezahlte Pause (Minuten)</label><input id="break" inputmode="numeric" maxlength="4" value="0"></div>
+</div>
+<fieldset class="pay-premium-fields" aria-label="Zusätzlicher Zuschlag (%)">
+<div class="pay-field-grid">
+<div class="pay-field"><label for="percent">Zusätzlicher Zuschlag (%)</label><input id="percent" inputmode="decimal" maxlength="7" value="0" aria-describedby="premium-hint"></div>
+<div class="pay-field"><label for="premiumMinutes">Bezahlte Minuten mit Zuschlag</label><input id="premiumMinutes" inputmode="numeric" maxlength="4" aria-describedby="premium-hint"></div>
+</div><p id="premium-hint" class="pay-hint">Leer lassen, wenn der Zuschlag für die gesamte bezahlte Zeit gilt. Bei insgesamt 150 % gib 50 % ein.</p>
+</fieldset>
+<div class="pay-actions"><button class="button violet" type="submit" disabled>Bruttolohn berechnen</button><button class="button secondary" type="button" id="pay-example" disabled>Beispiel laden</button></div>
+<noscript><p>Aktiviere JavaScript zum Rechnen. Das Beispiel bleibt lesbar.</p></noscript>
+</form>
+<p class="pay-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="3"/><path d="M8 10V7a4 4 0 1 1 8 0v3"/></svg><span>Deine Eingaben bleiben im Browser. Keine Anmeldung, Speicherung oder Übertragung.</span></p>
+</section>
+<section class="pay-card pay-result" aria-labelledby="pay-result-title"><h2 id="pay-result-title">Geschätzter Bruttolohn</h2>
+<p id="pay-empty">Gib deine Schichtdaten ein und berechne die Aufschlüsselung.</p>
+<div id="pay-results" tabindex="-1" hidden>
+<p class="pay-total"><bdi id="pay-total"></bdi></p>
+<dl>
+<div><dt>Bezahlte Zeit</dt><dd><bdi id="pay-paid"></bdi></dd></div>
+<div id="pay-eligible-row" hidden><dt>Bezahlte Zeit mit Zuschlag</dt><dd><bdi id="pay-eligible"></bdi></dd></div>
+<div><dt>Grundlohn</dt><dd><bdi id="pay-base"></bdi></dd></div>
+<div><dt>Zusätzlicher Zuschlag</dt><dd><bdi id="pay-premium"></bdi></dd></div>
+</dl></div></section>
+</div>
+<section class="pay-card pay-guide" aria-labelledby="pay-example-title">
+<h2 id="pay-example-title">Beispiel laden</h2><p>Beispiel: 22:00–06:00, 30 Minuten unbezahlte Pause, 20 € pro Stunde und 25 % Zuschlag für 4 bezahlte Stunden ergeben 170 € brutto.</p><p>Schätzung vor Steuern und Abzügen. Feste oder sich überschneidende Zuschläge sind nicht enthalten. Prüfe deinen Vertrag oder deine Abrechnung.</p>
+<a class="button secondary" href="https://apps.apple.com/app/id6818250917">ShiftMoon für iPhone laden</a>
+<details class="pay-lang"><summary>Sprache des Rechners</summary><nav aria-label="Sprache des Rechners"><a lang="en" hreflang="en" href="/tools/shift-pay-calculator/">English</a><a lang="nl" hreflang="nl" href="/nl/tools/ploegentoeslag-berekenen/">Nederlands</a><a lang="de" hreflang="de" href="/de/tools/shift-pay-calculator/" aria-current="page">Deutsch</a><a lang="fr" hreflang="fr" href="/fr/tools/shift-pay-calculator/">Français</a><a lang="es" hreflang="es" href="/es/tools/shift-pay-calculator/">Español</a><a lang="it" hreflang="it" href="/it/tools/shift-pay-calculator/">Italiano</a><a lang="pt-PT" hreflang="pt-PT" href="/pt-pt/tools/shift-pay-calculator/">Português (Portugal)</a><a lang="pt-BR" hreflang="pt-BR" href="/pt-br/tools/shift-pay-calculator/">Português (Brasil)</a><a lang="pl" hreflang="pl" href="/pl/tools/shift-pay-calculator/">Polski</a><a lang="uk" hreflang="uk" href="/uk/tools/rozrakhunok-zarplaty-za-zminu/">Українська</a><a lang="ru" hreflang="ru" href="/ru/tools/shift-pay-calculator/">Русский</a><a lang="tr" hreflang="tr" href="/tr/tools/shift-pay-calculator/">Türkçe</a><a lang="ar" hreflang="ar" href="/ar/tools/shift-pay-calculator/">العربية</a><a lang="he" hreflang="he" href="/he/tools/shift-pay-calculator/">עברית</a><a lang="sv" hreflang="sv" href="/sv/tools/shift-pay-calculator/">Svenska</a><a lang="da" hreflang="da" href="/da/tools/shift-pay-calculator/">Dansk</a><a lang="nb" hreflang="nb" href="/nb/tools/shift-pay-calculator/">Norsk bokmål</a><a lang="fi" hreflang="fi" href="/fi/tools/shift-pay-calculator/">Suomi</a><a lang="ja" hreflang="ja" href="/ja/tools/shift-pay-calculator/">日本語</a><a lang="ko" hreflang="ko" href="/ko/tools/shift-pay-calculator/">한국어</a></nav></details></section>
+</main></body></html>
