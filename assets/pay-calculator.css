@@ -58,3 +58,13 @@
   .pay-field input,.pay-field select{grid-row:2}
   .pay-next{grid-row:3}
 }
+
+/* WebKit gives native time controls an intrinsic width; keep it inside its grid track. */
+.pay-field{grid-template-columns:minmax(0,1fr);min-inline-size:0}
+.pay-field input,.pay-field select{display:block;box-sizing:border-box;min-inline-size:0;max-inline-size:100%}
+.pay-field input[type=time]{-webkit-appearance:none;appearance:none}
+.pay-field input[type=time]::-webkit-date-and-time-value{text-align:left;min-height:1em}
+@media(max-width:480px){
+  .pay-field:has(> input[type=time]),.pay-field:has(> #break){grid-column:1/-1}
+  .pay-actions .button{width:100%;white-space:normal;text-align:center}
+}
