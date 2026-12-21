@@ -1,3 +1,43 @@
+// Only pass known campaign labels to the App Store.
+(() => {
+  const allowed = new Set([
+    'ig-england-paid', 'ig-england-rota-v1', 'ig-england-pay-v1',
+    'ig-organic-rota', 'uk-shift-guides', 'uk-communities', 'uk-creator-pilot',
+    'shiftmoon_nl', 'shiftmoon_be', 'shiftmoon_fr', 'shiftmoon_es',
+    'factory_weekend_es_20261202', 'ig-organic-bio',
+    'ig-es-pay-dec26', 'ig-pl-rota-dec26', 'ig-he-night-dec26'
+  ]);
+  const here = new URL(location.href);
+  const explicit = here.searchParams.get('sm_campaign');
+  const source = here.searchParams.get('utm_source');
+  const medium = here.searchParams.get('utm_medium');
+  const paid = source === 'instagram' && medium === 'paid_social'
+    ? here.searchParams.get('utm_campaign') : null;
+  const bio = source === 'ig' && medium === 'social' &&
+    here.searchParams.get('utm_content') === 'link_in_bio';
+  let campaign = bio ? 'ig-organic-bio' : null;
+  if (allowed.has(paid)) campaign = paid;
+  if (allowed.has(explicit)) campaign = explicit;
+  if (!campaign) return;
+  document.querySelectorAll('a[href]').forEach(link => {
+    let destination;
+    try { destination = new URL(link.getAttribute('href'), here); } catch { return; }
+    if (destination.protocol !== 'https:' && destination.protocol !== 'http:') return;
+    if (destination.hostname === 'apps.apple.com' &&
+        /\/id6818250917\/?$/.test(destination.pathname)) {
+      destination.searchParams.set('pt', '129540222');
+      destination.searchParams.set('ct', campaign);
+      destination.searchParams.set('mt', '8');
+      link.href = destination.href;
+    } else if (destination.origin === here.origin &&
+               destination.pathname !== here.pathname &&
+               !destination.pathname.startsWith('/assets/')) {
+      destination.searchParams.set('sm_campaign', campaign);
+      link.href = destination.href;
+    }
+  });
+})();
+
 const menu = document.querySelector('.menu-toggle');
 menu?.addEventListener('click', () => {
   const open = menu.getAttribute('aria-expanded') !== 'true';
